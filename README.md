@@ -8,6 +8,7 @@
 | [gif-pdgs](gif-pdgs) | discord/pdgs, discord/pdgs_dummy, hd_size/pdgs |
 | [gif-dr2](gif-dr2) | discord/dr2 |
 | [gif-serenb](gif-serenb) | discord/seren_b |
+| [gif-etc](gif-etc) | discord/letter_font (letter 폰트 포즈) |
 
 `archive/`, `_compare/`은 이 저장소에 직접 들어 있습니다. 받을 때는 `git clone --recurse-submodules`를 씁니다.
 

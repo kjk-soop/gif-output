@@ -10,3 +10,6 @@
 [submodule "gif-serenb"]
 	path = gif-serenb
 	url = https://github.com/kjk-soop/gif-serenb.git
+[submodule "gif-etc"]
+	path = gif-etc
+	url = https://github.com/kjk-soop/gif-etc.git
