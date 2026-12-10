@@ -1,0 +1,52 @@
+{
+  "palette": {
+    "bag": {
+      "dark": "294869",
+      "normal": "2b4c6f",
+      "light": "507395",
+      "outline": "0a1830"
+    },
+    "pink": {
+      "dark": "c17873",
+      "light": "d99787",
+      "muted": "d5a8a3"
+    },
+    "cream": {
+      "dark": "c3a18d",
+      "light": "dfcab3"
+    },
+    "fur": {
+      "dark": "a66c49",
+      "light": "c59065",
+      "outline": "38160e"
+    }
+  },
+  "protected": {
+    "tear": [
+      "A9BEC7",
+      "B2848E"
+    ],
+    "mouth": [
+      "782D2B",
+      "BB635A"
+    ]
+  },
+  "protect_delta_e": 7.2,
+  "classify_max_delta_e": 20,
+  "extra_anchors": [
+    {
+      "name": "ear_rim",
+      "hex": "AC665A",
+      "bands": {
+        "fur": [
+          10,
+          14
+        ],
+        "pink": [
+          5.5,
+          10
+        ]
+      }
+    }
+  ]
+}

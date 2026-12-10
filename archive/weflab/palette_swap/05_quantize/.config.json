@@ -1,0 +1,13 @@
+{
+  "source_script": "scripts/tmp_palette_swap_05_quantize.py",
+  "median_filter_passes": [3, 5],
+  "post_snap_mode_filter_size": 5,
+  "lab_cluster_delta_e": 6,
+  "knn_k": 10,
+  "candidates_per_group": 400,
+  "quantize_groups": ["bag", "pink", "cream", "fur_general", "fur_stripe", "other"],
+  "manual_anchors": [
+    "2C4D70", "527499", "DFCAB3", "D28C82", "DA9A8B",
+    "BD9177", "C19D89", "C59065", "996245", "AC6D4C"
+  ]
+}

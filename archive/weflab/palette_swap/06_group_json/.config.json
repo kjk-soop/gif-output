@@ -1,0 +1,16 @@
+{
+  "source_script": "scripts/tmp_palette_swap_05_group_json.py",
+  "note": "frozen checkpoint copy of 05_group_json's output, not produced by a distinct stage-06 script",
+  "group_color_count": 3,
+  "farthest_candidate_cap": 200,
+  "brightness_labels": {"1": ["normal"], "2": ["dark", "light"], "3": ["dark", "normal", "light"]},
+  "white_min_brightness": 235,
+  "white_max_spread": 20,
+  "motions": ["happy", "angry", "sad", "stay", "walk_4legs", "walk_2legs"],
+  "named_seeds": {
+    "pink": {"dark": "9B6464", "light": "DBA495"},
+    "cream": {"dark": "C1A490", "light": "DFC9B5"},
+    "fur": {"orange": "996245", "yellow": "CC976C"},
+    "mouth": {"normal": "821F1F", "light": "B7625A"}
+  }
+}

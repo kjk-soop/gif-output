@@ -1,0 +1,6 @@
+{
+  "source_script": "scripts/palette_swap/ps_22_segment.py",
+  "segment_edge_delta_e": 2.5,
+  "segment_total_delta_e": 10,
+  "max_workers": 4
+}

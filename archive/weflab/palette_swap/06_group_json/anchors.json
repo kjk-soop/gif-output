@@ -1,0 +1,31 @@
+{
+  "bag": {
+    "dark": "314C6E",
+    "normal": "527499",
+    "light": "8697B6"
+  },
+  "pink": {
+    "dark": "9B6464",
+    "light": "DBA495"
+  },
+  "cream": {
+    "dark": "C1A490",
+    "light": "DFC9B5"
+  },
+  "fur": {
+    "orange": "996245",
+    "yellow": "CC976C"
+  },
+  "black": {
+    "only": "000000"
+  },
+  "tears": {
+    "dark": "5D5067",
+    "normal": "6B6375",
+    "light": "8697B6"
+  },
+  "mouth": {
+    "normal": "821F1F",
+    "light": "B7625A"
+  }
+}

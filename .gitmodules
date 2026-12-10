@@ -1,0 +1,12 @@
+[submodule "gif-ksc"]
+	path = gif-ksc
+	url = https://github.com/kjk-soop/gif-ksc.git
+[submodule "gif-pdgs"]
+	path = gif-pdgs
+	url = https://github.com/kjk-soop/gif-pdgs.git
+[submodule "gif-dr2"]
+	path = gif-dr2
+	url = https://github.com/kjk-soop/gif-dr2.git
+[submodule "gif-serenb"]
+	path = gif-serenb
+	url = https://github.com/kjk-soop/gif-serenb.git

@@ -1,0 +1,28 @@
+{
+  "palette": {
+    "bag": {
+      "dark": "DBCE8E",
+      "normal": "E6D895",
+      "light": "EDDF9A"
+    },
+    "pink": {
+      "dark": "9B6464",
+      "light": "DBA495"
+    },
+    "cream": {
+      "dark": "ECE4DE",
+      "light": "F5EFE9"
+    },
+    "fur": {
+      "orange": "999999",
+      "yellow": "CCCCCC"
+    }
+  },
+  "protected": {
+    "tear": ["A9BEC7", "B2848E"],
+    "mouth": ["C17873", "782D2B", "BB635A"]
+  },
+  "protect_delta_e": 5,
+  "black_max_brightness": 40,
+  "white_min_brightness": 240
+}

@@ -1,0 +1,1367 @@
+{
+  "source": "06_outline (all 6 motions combined)",
+  "total_opaque_pixels": 18858812,
+  "note": "colors covering less than 0.05% of opaque pixels (mostly anti-aliased edge blends) are omitted",
+  "colors": [
+    {
+      "hex": "#DDC8AF",
+      "rgb": [
+        221,
+        200,
+        175
+      ],
+      "pixel_count": 924813,
+      "share_pct": 4.904
+    },
+    {
+      "hex": "#000000",
+      "rgb": [
+        0,
+        0,
+        0
+      ],
+      "pixel_count": 767822,
+      "share_pct": 4.071
+    },
+    {
+      "hex": "#C69063",
+      "rgb": [
+        198,
+        144,
+        99
+      ],
+      "pixel_count": 635296,
+      "share_pct": 3.369
+    },
+    {
+      "hex": "#DDC5AE",
+      "rgb": [
+        221,
+        197,
+        174
+      ],
+      "pixel_count": 446753,
+      "share_pct": 2.369
+    },
+    {
+      "hex": "#BE875C",
+      "rgb": [
+        190,
+        135,
+        92
+      ],
+      "pixel_count": 382525,
+      "share_pct": 2.028
+    },
+    {
+      "hex": "#E1CAB2",
+      "rgb": [
+        225,
+        202,
+        178
+      ],
+      "pixel_count": 286594,
+      "share_pct": 1.52
+    },
+    {
+      "hex": "#D9C4AB",
+      "rgb": [
+        217,
+        196,
+        171
+      ],
+      "pixel_count": 284717,
+      "share_pct": 1.51
+    },
+    {
+      "hex": "#C69569",
+      "rgb": [
+        198,
+        149,
+        105
+      ],
+      "pixel_count": 282932,
+      "share_pct": 1.5
+    },
+    {
+      "hex": "#E1CCB3",
+      "rgb": [
+        225,
+        204,
+        179
+      ],
+      "pixel_count": 201904,
+      "share_pct": 1.071
+    },
+    {
+      "hex": "#A96C4A",
+      "rgb": [
+        169,
+        108,
+        74
+      ],
+      "pixel_count": 168486,
+      "share_pct": 0.893
+    },
+    {
+      "hex": "#C58E67",
+      "rgb": [
+        197,
+        142,
+        103
+      ],
+      "pixel_count": 168044,
+      "share_pct": 0.891
+    },
+    {
+      "hex": "#E1C9AF",
+      "rgb": [
+        225,
+        201,
+        175
+      ],
+      "pixel_count": 165641,
+      "share_pct": 0.878
+    },
+    {
+      "hex": "#CA9467",
+      "rgb": [
+        202,
+        148,
+        103
+      ],
+      "pixel_count": 159623,
+      "share_pct": 0.846
+    },
+    {
+      "hex": "#DECAB5",
+      "rgb": [
+        222,
+        202,
+        181
+      ],
+      "pixel_count": 156303,
+      "share_pct": 0.829
+    },
+    {
+      "hex": "#C28D62",
+      "rgb": [
+        194,
+        141,
+        98
+      ],
+      "pixel_count": 142149,
+      "share_pct": 0.754
+    },
+    {
+      "hex": "#DAC6B1",
+      "rgb": [
+        218,
+        198,
+        177
+      ],
+      "pixel_count": 141069,
+      "share_pct": 0.748
+    },
+    {
+      "hex": "#C99269",
+      "rgb": [
+        201,
+        146,
+        105
+      ],
+      "pixel_count": 135104,
+      "share_pct": 0.716
+    },
+    {
+      "hex": "#C18A5E",
+      "rgb": [
+        193,
+        138,
+        94
+      ],
+      "pixel_count": 127645,
+      "share_pct": 0.677
+    },
+    {
+      "hex": "#C38C5F",
+      "rgb": [
+        195,
+        140,
+        95
+      ],
+      "pixel_count": 120725,
+      "share_pct": 0.64
+    },
+    {
+      "hex": "#C29D8B",
+      "rgb": [
+        194,
+        157,
+        139
+      ],
+      "pixel_count": 112680,
+      "share_pct": 0.597
+    },
+    {
+      "hex": "#C28E65",
+      "rgb": [
+        194,
+        142,
+        101
+      ],
+      "pixel_count": 107837,
+      "share_pct": 0.572
+    },
+    {
+      "hex": "#304E6F",
+      "rgb": [
+        48,
+        78,
+        111
+      ],
+      "pixel_count": 96510,
+      "share_pct": 0.512
+    },
+    {
+      "hex": "#507297",
+      "rgb": [
+        80,
+        114,
+        151
+      ],
+      "pixel_count": 95476,
+      "share_pct": 0.506
+    },
+    {
+      "hex": "#D48E84",
+      "rgb": [
+        212,
+        142,
+        132
+      ],
+      "pixel_count": 87760,
+      "share_pct": 0.465
+    },
+    {
+      "hex": "#D0877E",
+      "rgb": [
+        208,
+        135,
+        126
+      ],
+      "pixel_count": 85314,
+      "share_pct": 0.452
+    },
+    {
+      "hex": "#C39B82",
+      "rgb": [
+        195,
+        155,
+        130
+      ],
+      "pixel_count": 79814,
+      "share_pct": 0.423
+    },
+    {
+      "hex": "#D69487",
+      "rgb": [
+        214,
+        148,
+        135
+      ],
+      "pixel_count": 74227,
+      "share_pct": 0.394
+    },
+    {
+      "hex": "#507698",
+      "rgb": [
+        80,
+        118,
+        152
+      ],
+      "pixel_count": 71471,
+      "share_pct": 0.379
+    },
+    {
+      "hex": "#E5CDB6",
+      "rgb": [
+        229,
+        205,
+        182
+      ],
+      "pixel_count": 71262,
+      "share_pct": 0.378
+    },
+    {
+      "hex": "#C58D62",
+      "rgb": [
+        197,
+        141,
+        98
+      ],
+      "pixel_count": 70833,
+      "share_pct": 0.376
+    },
+    {
+      "hex": "#4D6E8F",
+      "rgb": [
+        77,
+        110,
+        143
+      ],
+      "pixel_count": 68689,
+      "share_pct": 0.364
+    },
+    {
+      "hex": "#C69466",
+      "rgb": [
+        198,
+        148,
+        102
+      ],
+      "pixel_count": 67529,
+      "share_pct": 0.358
+    },
+    {
+      "hex": "#CA996F",
+      "rgb": [
+        202,
+        153,
+        111
+      ],
+      "pixel_count": 66007,
+      "share_pct": 0.35
+    },
+    {
+      "hex": "#DAC3AD",
+      "rgb": [
+        218,
+        195,
+        173
+      ],
+      "pixel_count": 65896,
+      "share_pct": 0.349
+    },
+    {
+      "hex": "#DB958A",
+      "rgb": [
+        219,
+        149,
+        138
+      ],
+      "pixel_count": 61071,
+      "share_pct": 0.324
+    },
+    {
+      "hex": "#C29163",
+      "rgb": [
+        194,
+        145,
+        99
+      ],
+      "pixel_count": 45658,
+      "share_pct": 0.242
+    },
+    {
+      "hex": "#D49A87",
+      "rgb": [
+        212,
+        154,
+        135
+      ],
+      "pixel_count": 45249,
+      "share_pct": 0.24
+    },
+    {
+      "hex": "#CC9469",
+      "rgb": [
+        204,
+        148,
+        105
+      ],
+      "pixel_count": 45116,
+      "share_pct": 0.239
+    },
+    {
+      "hex": "#DA9B90",
+      "rgb": [
+        218,
+        155,
+        144
+      ],
+      "pixel_count": 42108,
+      "share_pct": 0.223
+    },
+    {
+      "hex": "#A66C4D",
+      "rgb": [
+        166,
+        108,
+        77
+      ],
+      "pixel_count": 41345,
+      "share_pct": 0.219
+    },
+    {
+      "hex": "#E5CDBA",
+      "rgb": [
+        229,
+        205,
+        186
+      ],
+      "pixel_count": 39028,
+      "share_pct": 0.207
+    },
+    {
+      "hex": "#AD6F50",
+      "rgb": [
+        173,
+        111,
+        80
+      ],
+      "pixel_count": 37596,
+      "share_pct": 0.199
+    },
+    {
+      "hex": "#C9956A",
+      "rgb": [
+        201,
+        149,
+        106
+      ],
+      "pixel_count": 36769,
+      "share_pct": 0.195
+    },
+    {
+      "hex": "#C58E5E",
+      "rgb": [
+        197,
+        142,
+        94
+      ],
+      "pixel_count": 36502,
+      "share_pct": 0.194
+    },
+    {
+      "hex": "#DDC7AF",
+      "rgb": [
+        221,
+        199,
+        175
+      ],
+      "pixel_count": 35529,
+      "share_pct": 0.188
+    },
+    {
+      "hex": "#B07652",
+      "rgb": [
+        176,
+        118,
+        82
+      ],
+      "pixel_count": 31652,
+      "share_pct": 0.168
+    },
+    {
+      "hex": "#E1CAB1",
+      "rgb": [
+        225,
+        202,
+        177
+      ],
+      "pixel_count": 29929,
+      "share_pct": 0.159
+    },
+    {
+      "hex": "#DDC6AE",
+      "rgb": [
+        221,
+        198,
+        174
+      ],
+      "pixel_count": 29901,
+      "share_pct": 0.159
+    },
+    {
+      "hex": "#A9654F",
+      "rgb": [
+        169,
+        101,
+        79
+      ],
+      "pixel_count": 25106,
+      "share_pct": 0.133
+    },
+    {
+      "hex": "#DEC8AF",
+      "rgb": [
+        222,
+        200,
+        175
+      ],
+      "pixel_count": 24097,
+      "share_pct": 0.128
+    },
+    {
+      "hex": "#57789B",
+      "rgb": [
+        87,
+        120,
+        155
+      ],
+      "pixel_count": 23872,
+      "share_pct": 0.127
+    },
+    {
+      "hex": "#96624C",
+      "rgb": [
+        150,
+        98,
+        76
+      ],
+      "pixel_count": 22570,
+      "share_pct": 0.12
+    },
+    {
+      "hex": "#E0C9B1",
+      "rgb": [
+        224,
+        201,
+        177
+      ],
+      "pixel_count": 22513,
+      "share_pct": 0.119
+    },
+    {
+      "hex": "#C69064",
+      "rgb": [
+        198,
+        144,
+        100
+      ],
+      "pixel_count": 22362,
+      "share_pct": 0.119
+    },
+    {
+      "hex": "#E1CBB3",
+      "rgb": [
+        225,
+        203,
+        179
+      ],
+      "pixel_count": 22029,
+      "share_pct": 0.117
+    },
+    {
+      "hex": "#270B0A",
+      "rgb": [
+        39,
+        11,
+        10
+      ],
+      "pixel_count": 20448,
+      "share_pct": 0.108
+    },
+    {
+      "hex": "#E1C9B0",
+      "rgb": [
+        225,
+        201,
+        176
+      ],
+      "pixel_count": 19342,
+      "share_pct": 0.103
+    },
+    {
+      "hex": "#210000",
+      "rgb": [
+        33,
+        0,
+        0
+      ],
+      "pixel_count": 18446,
+      "share_pct": 0.098
+    },
+    {
+      "hex": "#E1CBB2",
+      "rgb": [
+        225,
+        203,
+        178
+      ],
+      "pixel_count": 18424,
+      "share_pct": 0.098
+    },
+    {
+      "hex": "#DAC4AC",
+      "rgb": [
+        218,
+        196,
+        172
+      ],
+      "pixel_count": 18366,
+      "share_pct": 0.097
+    },
+    {
+      "hex": "#220000",
+      "rgb": [
+        34,
+        0,
+        0
+      ],
+      "pixel_count": 18286,
+      "share_pct": 0.097
+    },
+    {
+      "hex": "#200000",
+      "rgb": [
+        32,
+        0,
+        0
+      ],
+      "pixel_count": 18284,
+      "share_pct": 0.097
+    },
+    {
+      "hex": "#E0CAB2",
+      "rgb": [
+        224,
+        202,
+        178
+      ],
+      "pixel_count": 17909,
+      "share_pct": 0.095
+    },
+    {
+      "hex": "#1F0000",
+      "rgb": [
+        31,
+        0,
+        0
+      ],
+      "pixel_count": 17860,
+      "share_pct": 0.095
+    },
+    {
+      "hex": "#230000",
+      "rgb": [
+        35,
+        0,
+        0
+      ],
+      "pixel_count": 17851,
+      "share_pct": 0.095
+    },
+    {
+      "hex": "#C79569",
+      "rgb": [
+        199,
+        149,
+        105
+      ],
+      "pixel_count": 17760,
+      "share_pct": 0.094
+    },
+    {
+      "hex": "#C6A391",
+      "rgb": [
+        198,
+        163,
+        145
+      ],
+      "pixel_count": 17265,
+      "share_pct": 0.092
+    },
+    {
+      "hex": "#E0C9AF",
+      "rgb": [
+        224,
+        201,
+        175
+      ],
+      "pixel_count": 16980,
+      "share_pct": 0.09
+    },
+    {
+      "hex": "#000300",
+      "rgb": [
+        0,
+        3,
+        0
+      ],
+      "pixel_count": 16867,
+      "share_pct": 0.089
+    },
+    {
+      "hex": "#1E0000",
+      "rgb": [
+        30,
+        0,
+        0
+      ],
+      "pixel_count": 16754,
+      "share_pct": 0.089
+    },
+    {
+      "hex": "#C0895D",
+      "rgb": [
+        192,
+        137,
+        93
+      ],
+      "pixel_count": 16639,
+      "share_pct": 0.088
+    },
+    {
+      "hex": "#210407",
+      "rgb": [
+        33,
+        4,
+        7
+      ],
+      "pixel_count": 16573,
+      "share_pct": 0.088
+    },
+    {
+      "hex": "#240000",
+      "rgb": [
+        36,
+        0,
+        0
+      ],
+      "pixel_count": 16533,
+      "share_pct": 0.088
+    },
+    {
+      "hex": "#2F4D6E",
+      "rgb": [
+        47,
+        77,
+        110
+      ],
+      "pixel_count": 16405,
+      "share_pct": 0.087
+    },
+    {
+      "hex": "#DCC7B0",
+      "rgb": [
+        220,
+        199,
+        176
+      ],
+      "pixel_count": 16254,
+      "share_pct": 0.086
+    },
+    {
+      "hex": "#CA9468",
+      "rgb": [
+        202,
+        148,
+        104
+      ],
+      "pixel_count": 15713,
+      "share_pct": 0.083
+    },
+    {
+      "hex": "#DCC5AD",
+      "rgb": [
+        220,
+        197,
+        173
+      ],
+      "pixel_count": 15631,
+      "share_pct": 0.083
+    },
+    {
+      "hex": "#1D0000",
+      "rgb": [
+        29,
+        0,
+        0
+      ],
+      "pixel_count": 15489,
+      "share_pct": 0.082
+    },
+    {
+      "hex": "#000400",
+      "rgb": [
+        0,
+        4,
+        0
+      ],
+      "pixel_count": 15471,
+      "share_pct": 0.082
+    },
+    {
+      "hex": "#DFC9B1",
+      "rgb": [
+        223,
+        201,
+        177
+      ],
+      "pixel_count": 15469,
+      "share_pct": 0.082
+    },
+    {
+      "hex": "#250000",
+      "rgb": [
+        37,
+        0,
+        0
+      ],
+      "pixel_count": 15213,
+      "share_pct": 0.081
+    },
+    {
+      "hex": "#BF885D",
+      "rgb": [
+        191,
+        136,
+        93
+      ],
+      "pixel_count": 15149,
+      "share_pct": 0.08
+    },
+    {
+      "hex": "#DEC9B0",
+      "rgb": [
+        222,
+        201,
+        176
+      ],
+      "pixel_count": 15129,
+      "share_pct": 0.08
+    },
+    {
+      "hex": "#D39C90",
+      "rgb": [
+        211,
+        156,
+        144
+      ],
+      "pixel_count": 15120,
+      "share_pct": 0.08
+    },
+    {
+      "hex": "#E0CAB1",
+      "rgb": [
+        224,
+        202,
+        177
+      ],
+      "pixel_count": 14697,
+      "share_pct": 0.078
+    },
+    {
+      "hex": "#CB9468",
+      "rgb": [
+        203,
+        148,
+        104
+      ],
+      "pixel_count": 14622,
+      "share_pct": 0.078
+    },
+    {
+      "hex": "#DFCCB6",
+      "rgb": [
+        223,
+        204,
+        182
+      ],
+      "pixel_count": 14424,
+      "share_pct": 0.076
+    },
+    {
+      "hex": "#260000",
+      "rgb": [
+        38,
+        0,
+        0
+      ],
+      "pixel_count": 14198,
+      "share_pct": 0.075
+    },
+    {
+      "hex": "#C28A62",
+      "rgb": [
+        194,
+        138,
+        98
+      ],
+      "pixel_count": 14018,
+      "share_pct": 0.074
+    },
+    {
+      "hex": "#000500",
+      "rgb": [
+        0,
+        5,
+        0
+      ],
+      "pixel_count": 13781,
+      "share_pct": 0.073
+    },
+    {
+      "hex": "#1C0000",
+      "rgb": [
+        28,
+        0,
+        0
+      ],
+      "pixel_count": 13664,
+      "share_pct": 0.072
+    },
+    {
+      "hex": "#DFC9B0",
+      "rgb": [
+        223,
+        201,
+        176
+      ],
+      "pixel_count": 13537,
+      "share_pct": 0.072
+    },
+    {
+      "hex": "#B56F5D",
+      "rgb": [
+        181,
+        111,
+        93
+      ],
+      "pixel_count": 13518,
+      "share_pct": 0.072
+    },
+    {
+      "hex": "#E0CAB3",
+      "rgb": [
+        224,
+        202,
+        179
+      ],
+      "pixel_count": 13268,
+      "share_pct": 0.07
+    },
+    {
+      "hex": "#DFCAB4",
+      "rgb": [
+        223,
+        202,
+        180
+      ],
+      "pixel_count": 13025,
+      "share_pct": 0.069
+    },
+    {
+      "hex": "#DECAB4",
+      "rgb": [
+        222,
+        202,
+        180
+      ],
+      "pixel_count": 13007,
+      "share_pct": 0.069
+    },
+    {
+      "hex": "#CE9971",
+      "rgb": [
+        206,
+        153,
+        113
+      ],
+      "pixel_count": 12869,
+      "share_pct": 0.068
+    },
+    {
+      "hex": "#270000",
+      "rgb": [
+        39,
+        0,
+        0
+      ],
+      "pixel_count": 12741,
+      "share_pct": 0.068
+    },
+    {
+      "hex": "#C68F65",
+      "rgb": [
+        198,
+        143,
+        101
+      ],
+      "pixel_count": 12624,
+      "share_pct": 0.067
+    },
+    {
+      "hex": "#C28A5B",
+      "rgb": [
+        194,
+        138,
+        91
+      ],
+      "pixel_count": 12476,
+      "share_pct": 0.066
+    },
+    {
+      "hex": "#C99268",
+      "rgb": [
+        201,
+        146,
+        104
+      ],
+      "pixel_count": 12372,
+      "share_pct": 0.066
+    },
+    {
+      "hex": "#C58E66",
+      "rgb": [
+        197,
+        142,
+        102
+      ],
+      "pixel_count": 12352,
+      "share_pct": 0.065
+    },
+    {
+      "hex": "#C79165",
+      "rgb": [
+        199,
+        145,
+        101
+      ],
+      "pixel_count": 12351,
+      "share_pct": 0.065
+    },
+    {
+      "hex": "#D9C4AC",
+      "rgb": [
+        217,
+        196,
+        172
+      ],
+      "pixel_count": 11952,
+      "share_pct": 0.063
+    },
+    {
+      "hex": "#1B0000",
+      "rgb": [
+        27,
+        0,
+        0
+      ],
+      "pixel_count": 11892,
+      "share_pct": 0.063
+    },
+    {
+      "hex": "#C69062",
+      "rgb": [
+        198,
+        144,
+        98
+      ],
+      "pixel_count": 11661,
+      "share_pct": 0.062
+    },
+    {
+      "hex": "#000600",
+      "rgb": [
+        0,
+        6,
+        0
+      ],
+      "pixel_count": 11605,
+      "share_pct": 0.062
+    },
+    {
+      "hex": "#DDC8B0",
+      "rgb": [
+        221,
+        200,
+        176
+      ],
+      "pixel_count": 11572,
+      "share_pct": 0.061
+    },
+    {
+      "hex": "#CA9368",
+      "rgb": [
+        202,
+        147,
+        104
+      ],
+      "pixel_count": 11490,
+      "share_pct": 0.061
+    },
+    {
+      "hex": "#280000",
+      "rgb": [
+        40,
+        0,
+        0
+      ],
+      "pixel_count": 11342,
+      "share_pct": 0.06
+    },
+    {
+      "hex": "#E2CCB4",
+      "rgb": [
+        226,
+        204,
+        180
+      ],
+      "pixel_count": 11264,
+      "share_pct": 0.06
+    },
+    {
+      "hex": "#DCC5AE",
+      "rgb": [
+        220,
+        197,
+        174
+      ],
+      "pixel_count": 11127,
+      "share_pct": 0.059
+    },
+    {
+      "hex": "#A96C4B",
+      "rgb": [
+        169,
+        108,
+        75
+      ],
+      "pixel_count": 10975,
+      "share_pct": 0.058
+    },
+    {
+      "hex": "#C39166",
+      "rgb": [
+        195,
+        145,
+        102
+      ],
+      "pixel_count": 10944,
+      "share_pct": 0.058
+    },
+    {
+      "hex": "#C38C60",
+      "rgb": [
+        195,
+        140,
+        96
+      ],
+      "pixel_count": 10914,
+      "share_pct": 0.058
+    },
+    {
+      "hex": "#80453B",
+      "rgb": [
+        128,
+        69,
+        59
+      ],
+      "pixel_count": 10818,
+      "share_pct": 0.057
+    },
+    {
+      "hex": "#C89167",
+      "rgb": [
+        200,
+        145,
+        103
+      ],
+      "pixel_count": 10707,
+      "share_pct": 0.057
+    },
+    {
+      "hex": "#C39E8C",
+      "rgb": [
+        195,
+        158,
+        140
+      ],
+      "pixel_count": 10696,
+      "share_pct": 0.057
+    },
+    {
+      "hex": "#C28E64",
+      "rgb": [
+        194,
+        142,
+        100
+      ],
+      "pixel_count": 10677,
+      "share_pct": 0.057
+    },
+    {
+      "hex": "#DFC9AF",
+      "rgb": [
+        223,
+        201,
+        175
+      ],
+      "pixel_count": 10606,
+      "share_pct": 0.056
+    },
+    {
+      "hex": "#DBC7B0",
+      "rgb": [
+        219,
+        199,
+        176
+      ],
+      "pixel_count": 10573,
+      "share_pct": 0.056
+    },
+    {
+      "hex": "#C68F64",
+      "rgb": [
+        198,
+        143,
+        100
+      ],
+      "pixel_count": 10296,
+      "share_pct": 0.055
+    },
+    {
+      "hex": "#E1CAB3",
+      "rgb": [
+        225,
+        202,
+        179
+      ],
+      "pixel_count": 10287,
+      "share_pct": 0.055
+    },
+    {
+      "hex": "#DEC9B2",
+      "rgb": [
+        222,
+        201,
+        178
+      ],
+      "pixel_count": 10262,
+      "share_pct": 0.054
+    },
+    {
+      "hex": "#1A0000",
+      "rgb": [
+        26,
+        0,
+        0
+      ],
+      "pixel_count": 10155,
+      "share_pct": 0.054
+    },
+    {
+      "hex": "#C59063",
+      "rgb": [
+        197,
+        144,
+        99
+      ],
+      "pixel_count": 10138,
+      "share_pct": 0.054
+    },
+    {
+      "hex": "#290000",
+      "rgb": [
+        41,
+        0,
+        0
+      ],
+      "pixel_count": 10030,
+      "share_pct": 0.053
+    },
+    {
+      "hex": "#C99368",
+      "rgb": [
+        201,
+        147,
+        104
+      ],
+      "pixel_count": 9985,
+      "share_pct": 0.053
+    },
+    {
+      "hex": "#C99467",
+      "rgb": [
+        201,
+        148,
+        103
+      ],
+      "pixel_count": 9942,
+      "share_pct": 0.053
+    },
+    {
+      "hex": "#305273",
+      "rgb": [
+        48,
+        82,
+        115
+      ],
+      "pixel_count": 9937,
+      "share_pct": 0.053
+    },
+    {
+      "hex": "#C58F66",
+      "rgb": [
+        197,
+        143,
+        102
+      ],
+      "pixel_count": 9773,
+      "share_pct": 0.052
+    },
+    {
+      "hex": "#BB8D71",
+      "rgb": [
+        187,
+        141,
+        113
+      ],
+      "pixel_count": 9757,
+      "share_pct": 0.052
+    },
+    {
+      "hex": "#C69469",
+      "rgb": [
+        198,
+        148,
+        105
+      ],
+      "pixel_count": 9609,
+      "share_pct": 0.051
+    },
+    {
+      "hex": "#C89168",
+      "rgb": [
+        200,
+        145,
+        104
+      ],
+      "pixel_count": 9562,
+      "share_pct": 0.051
+    },
+    {
+      "hex": "#DEC8B0",
+      "rgb": [
+        222,
+        200,
+        176
+      ],
+      "pixel_count": 9476,
+      "share_pct": 0.05
+    },
+    {
+      "hex": "#DBC5AD",
+      "rgb": [
+        219,
+        197,
+        173
+      ],
+      "pixel_count": 9451,
+      "share_pct": 0.05
+    }
+  ]
+}

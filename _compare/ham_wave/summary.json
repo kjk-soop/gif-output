@@ -1,0 +1,21 @@
+{
+  "openrouter": {
+    "frames": 97,
+    "bytes": 1687226
+  },
+  "byteplus": {
+    "frames": 97,
+    "bytes": 1522604
+  },
+  "compared_frames": 97,
+  "mean_abs_diff_per_aligned_frame": [
+    53.4,
+    131.1,
+    141.0,
+    129.0,
+    127.6,
+    132.9,
+    114.6,
+    112.5
+  ]
+}
