@@ -12,8 +12,6 @@
 
 `archive/`, `_compare/`는 이 저장소에 직접 들어 있음. 받을 때는 `git clone --recurse-submodules`를 씀.
 
-## 팩킹 결과물 읽는 법
-
 ### 색상 방식
 | 방식 | 설명 |
 |---|---|
