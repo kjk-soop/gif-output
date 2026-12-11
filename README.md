@@ -4,48 +4,52 @@
 
 <div align="center">
 
-| 서브모듈                     | 내용                                                             |
+| 서브모듈 | 내용 |
 |:---:|:---:|
-| [gif-ksc](gif-ksc)       | discord/ksc, discord/ham, discord/letter, hd\_size/ksc, weflab |
-| [gif-pdgs](gif-pdgs)     | discord/pdgs, discord/pdgs\_dummy, hd\_size/pdgs               |
-| [gif-dr2](gif-dr2)       | discord/dr2                                                    |
-| [gif-serenb](gif-serenb) | discord/seren\_b                                               |
-| [gif-etc](gif-etc)       | discord/letter\_font (letter 폰트 포즈)                            |
+| [gif-ksc](gif-ksc) | discord/ksc, discord/ham, discord/letter, hd\_size/ksc, weflab |
+| [gif-pdgs](gif-pdgs) | discord/pdgs, discord/pdgs\_dummy, hd\_size/pdgs |
+| [gif-dr2](gif-dr2) | discord/dr2 |
+| [gif-serenb](gif-serenb) | discord/seren\_b |
+| [gif-etc](gif-etc) | discord/letter\_font (letter 폰트 포즈) |
 
 </div>
 
 `archive/`, `_compare/`는 이 저장소에 직접 들어 있음. 받을 때는 `git clone --recurse-submodules`를 씀.
 
+### 파일명
+
+<div align="center">
+
+| 구분 | 파일명 |
+|:---:|:---:|
+| 형식 | `{이름}_{프레임 범위}_{프레임 수}_{재생속도}_{이미지 크기}_{색상 방식}.webp` |
+| 예시 | `apologize_007-097_54_0.087_320_ic.webp` |
+
+</div>
+
+<div align="center">
+
+| 항목 | 예시 | 의미 |
+|:---:|:---:|:---:|
+| 이름 | `apologize` | 동작 묘사 |
+| 프레임 범위 | `007-097` | (원본 영상 기준) 사용된 프레임 구간 |
+| 프레임 수 | `54` | 포함된 프레임 수 |
+| 재생속도 | `0.087` | 1 프레임 재생 시간(초) |
+| 이미지 크기 | `320` | 이미지 크기(px) |
+| 색상 방식 | `ic` / `tc` | **ic** (indexed color) : 255색 제한 (색상 압축)<br>**tc** (true color) : 원본 색상 |
+
+</div>
+
 ### 파일 용도
 
 <div align="center">
 
-| 파일            | 용도                          |
+| 파일 | 용도 |
 |:---:|:---:|
-| `128_ic.webp` | 이모지용                        |
-| `xxx_ic.png`  | 디스코드 스티커용 (apng, 512 KB 제한) |
-| `320_ic.webp` | 기본 사이즈 ic                   |
-| `320_tc.webp` | 기본 사이즈 tc                   |
-
-</div>
-
-### 파일명
-
-```
-{이름}_{프레임 범위}_{프레임 수}_{재생속도}_{이미지 크기}_{색상 방식}.webp
-예) apologize_007-097_54_0.087_320_ic.webp
-```
-
-<div align="center">
-
-| 항목     | 예시          | 의미                                                                        |
-|:---:|:---:|:---:|
-| 이름     | `apologize` | 동작 묘사                                                                     |
-| 프레임 범위 | `007-097`   | (원본 영상 기준) 사용된 프레임 구간                                                    |
-| 프레임 수  | `54`        | 포함된 프레임 수                                                                 |
-| 재생속도   | `0.087`     | 1 프레임 재생 시간(초)                                                            |
-| 이미지 크기 | `320`       | 이미지 크기(px)                                                                |
-| 색상 방식  | `ic` / `tc` | **ic** (indexed color) : 255색 내로 색상을 압축<br>**tc** (true color) : 원본 색상 사용 |
+| `128_ic.webp` | 이모지용 |
+| `xxx_ic.png` | 디스코드 스티커용<br>(apng 방식, 512 KB 제한) |
+| `320_ic.webp` | 기본 사이즈 ic |
+| `320_tc.webp` | 기본 사이즈 tc |
 
 </div>
 
