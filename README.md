@@ -55,8 +55,6 @@
 </tr>
 </table>
 
-예시: <code>helltaker_dance</code>
-
 </div>
 
 ### 라이선스 및 저작권
